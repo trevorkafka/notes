@@ -6,7 +6,7 @@ tags:
   - reference-sheets
 aliases:
   - "815291"
-modified: 2025-09-30
+modified: 2026-11-28
 ---
 
 See also [[Hyperbolic Identities]].
@@ -97,3 +97,15 @@ $$
 \tan \frac{\theta}{2} = \pm \sqrt{\frac{1 - \cos \theta}{1 + \cos \theta}}
 \end{gather*}
 $$
+
+# Sum-to-Product Identities
+$$
+\begin{align*}
+\cos \alpha + \cos \beta &= 2 \cos \frac{\alpha - \beta}{2} \cos \frac{\alpha + \beta}{2} \\[0.5em]
+\sin \alpha + \sin \beta &= 2 \cos \frac{\alpha - \beta}{2} \sin \frac{\alpha + \beta}{2} \\[0.5em]
+\cos \alpha - \cos \beta &= -2 \sin \frac{\alpha - \beta}{2} \sin \frac{\alpha + \beta}{2} \\[0.5em]
+\sin \alpha - \sin \beta &= 2 \sin \frac{\alpha - \beta}{2} \cos \frac{\alpha + \beta}{2}
+\end{align*}
+$$
+
+See [[Sum-to-Product Identities]] for a derivation of these identities using vector addition.

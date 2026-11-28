@@ -24,6 +24,11 @@ html[saved-theme="dark"] .invert img {
 	filter: invert(92%);
 }
 
+// like .invert, but keeps colored diagrams' hues (red stays red, blue stays blue) in dark mode
+html[saved-theme="dark"] .invert-hue img {
+	filter: invert(92%) hue-rotate(180deg);
+}
+
 li .katex-html {
 	margin: 16px 0px;
 }
