@@ -61,3 +61,17 @@ $$
 \color{#3b7ddd} \cos(\alpha - \beta) &\color{#3b7ddd}= \cos \alpha \cos \beta + \sin \alpha \sin \beta.
 \end{aligned}
 $$
+
+# Example
+
+>[!example] Computing $\cos 75^\circ$ Exactly
+>Since $75^\circ = 45^\circ + 30^\circ$, and the sines and cosines of $45^\circ$ and $30^\circ$ are known, use the cosine sum formula.
+>$$
+>\begin{aligned}
+>\cos 75^\circ &= \cos(45^\circ + 30^\circ) \\
+>&= \cos 45^\circ \cos 30^\circ - \sin 45^\circ \sin 30^\circ \\
+>&= \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} - \frac{\sqrt{2}}{2} \cdot \frac{1}{2} \\
+>&= \boxed{\frac{\sqrt{6} - \sqrt{2}}{4}}.
+>\end{aligned}
+>$$
+>As a check, $\frac{\sqrt{6} - \sqrt{2}}{4} \approx 0.2588$, which matches $\cos 75^\circ \approx 0.2588.$

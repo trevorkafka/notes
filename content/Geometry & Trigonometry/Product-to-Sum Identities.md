@@ -7,7 +7,7 @@ aliases:
 modified: 2026-11-28
 ---
 
-The **product-to-sum identities** rewrite a product of two sines or cosines, such as $\cos \alpha \cos \beta$, as a sum or difference of sines or cosines of $\alpha + \beta$ and $\alpha - \beta.$ They come in handy for integrating products of trigonometric functions, simplifying expressions, and seeing how two waves combine when multiplied together. They are the [[Sum-to-Product Identities]] read in reverse. See also [[Trigonometric Identities]].
+The **product-to-sum identities** rewrite a product of two sines or cosines, such as $\cos \alpha \cos \beta$, as a sum or difference of sines or cosines of $\alpha + \beta$ and $\alpha - \beta.$ They come in handy for integrating products of trigonometric functions, simplifying expressions, and showing that the product of two waves is a sum of waves at the sum and difference frequencies. They are the [[Sum-to-Product Identities]] read in reverse. See also [[Trigonometric Identities]].
 
 >[!note] Product-to-Sum Identities
 >$$
