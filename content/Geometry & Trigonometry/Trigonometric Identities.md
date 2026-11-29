@@ -78,6 +78,8 @@ $$
 >\end{cases}
 >$$
 
+See [[Sum and Difference Formulas]] for a derivation of the sine and cosine formulas using a rectangle.
+
 # Double-Angle Formulas
 $$
 \begin{align*}
@@ -108,4 +110,16 @@ $$
 \end{align*}
 $$
 
-See [[Sum-to-Product Identities]] for a derivation of these identities using vector addition.
+See [[Sum-to-Product Identities]] for a derivation of these identities using vector addition and subtraction.
+
+# Product-to-Sum Identities
+$$
+\begin{align*}
+\cos \alpha \cos \beta &= \frac{1}{2} \bigl[ \cos(\alpha - \beta) + \cos(\alpha + \beta) \bigr] \\[0.5em]
+\sin \alpha \sin \beta &= \frac{1}{2} \bigl[ \cos(\alpha - \beta) - \cos(\alpha + \beta) \bigr] \\[0.5em]
+\sin \alpha \cos \beta &= \frac{1}{2} \bigl[ \sin(\alpha + \beta) + \sin(\alpha - \beta) \bigr] \\[0.5em]
+\cos \alpha \sin \beta &= \frac{1}{2} \bigl[ \sin(\alpha + \beta) - \sin(\alpha - \beta) \bigr]
+\end{align*}
+$$
+
+See [[Product-to-Sum Identities]] for a derivation of these identities from the sum-to-product identities.
